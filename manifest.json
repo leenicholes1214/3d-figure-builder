@@ -1,0 +1,17 @@
+{
+  "name": "HKDSE 3D 試題繪圖工具箱",
+  "short_name": "3D Builder",
+  "description": "HKDSE Interactive Orthographic 3D Geometry & Exam Diagram Studio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf7f5",
+  "theme_color": "#5A180F",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
